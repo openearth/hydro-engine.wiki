@@ -7,6 +7,7 @@ Existing tools and data:
 
 Where will the tools be used?
 * FEWS Accelerator (Mark van Dijk)
+    Where are Excel macros and executables - migrate to GitHub or SVN?
 * WFlow DSD workshop/tutorials (Corine ten Velden)
 * Multi-resolution modeling SO project (Hessel Winsemius)
 * ... projects
@@ -16,3 +17,10 @@ Requirements for Hydro Engine (API, RESTfull service):
 * Query rivers and catchments for a given point or region geometry
 * Download the following model variables (grids): DEM, landuse, soil type, soil parameters - check 3-clicks scripts and migrate grids to GEE if possible.
 
+Model generation options:
+
+1. Generate model from scratch, use local WTools to delineate LDD, rivers, compute percentile lookup tables, etc.
+2. 
+
+TODO:
+* Migrate WTools to WFlow?
