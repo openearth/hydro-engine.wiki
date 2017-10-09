@@ -11,8 +11,8 @@ Where will the tools be used?
 * Multi-resolution modeling SO project (Hessel Winsemius)
 * ... projects
 
-Requirements:
+Requirements for Hydro Engine (API, RESTfull service):
 * Raw data: geometry (catchments + rivers)
 * Query rivers and catchments for a given point or region geometry
-* Download the following model variables (grids): DEM, landuse, soil type, soil parameters
+* Download the following model variables (grids): DEM, landuse, soil type, soil parameters - check 3-clicks scripts and migrate grids to GEE if possible.
 
